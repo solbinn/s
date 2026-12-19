@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172b" />
+    <meta name="description" content="Ночное письмо от совы — откройте его одним нажатием." />
+    <title>Письмо от совы</title>
+  </head>
+  <body>
+    <main class="stage" id="scene">
+      <div class="grain" aria-hidden="true"></div>
+      <div class="ambient ambient-left" aria-hidden="true"></div>
+      <div class="ambient ambient-right" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="wordmark" href="/" aria-label="Письмо от совы — на главную">
+          <span class="wordmark-mark" aria-hidden="true">✦</span>
+          <span>NIGHT <strong>POST</strong></span>
+        </a>
+        <div class="delivery-note">
+          <span class="delivery-dot" aria-hidden="true"></span>
+          <span>Личная доставка</span>
+        </div>
+      </header>
+
+      <section class="scene-content" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span></span> После полуночи</p>
+          <h1 id="page-title">У совы есть<br /><em>письмо</em></h1>
+          <p class="intro-text">Нажмите на неё —<br />и послание найдёт вас.</p>
+        </div>
+
+        <div class="delivery-scene">
+          <div class="moonlight" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="star star-a" aria-hidden="true">✦</span>
+          <span class="star star-b" aria-hidden="true">·</span>
+          <span class="star star-c" aria-hidden="true">✧</span>
+          <span class="star star-d" aria-hidden="true">·</span>
+
+          <button class="owl-button" id="owlButton" type="button" aria-label="Открыть письмо" aria-controls="letter" aria-expanded="false">
+            <span class="owl-halo" aria-hidden="true"></span>
+            <svg class="owl" viewBox="0 0 280 300" role="img" aria-labelledby="owlTitle owlDesc">
+              <title id="owlTitle">Сова-курьер</title>
+              <desc id="owlDesc">Стилизованная сова с золотой печатью-письмом</desc>
+              <defs>
+                <linearGradient id="owlBody" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#687394"/>
+                  <stop offset="1" stop-color="#323b5d"/>
+                </linearGradient>
+                <linearGradient id="owlChest" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#bec0d0"/>
+                  <stop offset="1" stop-color="#777d9e"/>
+                </linearGradient>
+                <filter id="owlShadow" x="-30%" y="-20%" width="160%" height="180%">
+                  <feDropShadow dx="0" dy="13" stdDeviation="10" flood-color="#050817" flood-opacity=".44"/>
+                </filter>
+              </defs>
+              <g filter="url(#owlShadow)">
+                <path d="M42 106 28 43l57 33c18-13 43-20 64-20s46 7 64 20l57-33-14 64c9 21 13 48 8 80-9 61-61 96-115 96S53 247 44 186c-5-32-1-59 8-80Z" fill="url(#owlBody)" stroke="#8991ad" stroke-opacity=".35" stroke-width="3"/>
+                <path d="M74 153c0-53 37-91 75-91s75 38 75 91c0 30-16 56-39 71-13 9-24 21-36 42-12-21-23-33-36-42-23-15-39-41-39-71Z" fill="url(#owlChest)"/>
+                <path d="m28 43 20 82 37-49Z" fill="#414b6c" stroke="#8991ad" stroke-opacity=".35" stroke-width="3"/>
+                <path d="m252 43-20 82-37-49Z" fill="#414b6c" stroke="#8991ad" stroke-opacity=".35" stroke-width="3"/>
+                <circle cx="102" cy="115" r="47" fill="#e4ddcf"/>
+                <circle cx="178" cy="115" r="47" fill="#e4ddcf"/>
+                <circle cx="102" cy="115" r="27" fill="#252d4d"/>
+                <circle cx="178" cy="115" r="27" fill="#252d4d"/>
+                <circle cx="102" cy="115" r="10" fill="#d7a45b"/>
+                <circle cx="178" cy="115" r="10" fill="#d7a45b"/>
+                <circle cx="98" cy="110" r="4" fill="#fff9ed"/>
+                <circle cx="174" cy="110" r="4" fill="#fff9ed"/>
+                <path d="m140 130 13 0 11 20-18 18-18-18Z" fill="#d7a45b"/>
+                <path d="M108 173c24 17 40 17 64 0M111 211c23 14 35 14 58 0" fill="none" stroke="#5e6686" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+                <path d="M88 226c-17 18-24 35-22 51M192 226c17 18 24 35 22 51" fill="none" stroke="#d7a45b" stroke-width="7" stroke-linecap="round"/>
+                <path d="M79 266c14 5 25 5 38 0M163 266c13 5 24 5 38 0" fill="none" stroke="#d7a45b" stroke-width="7" stroke-linecap="round"/>
+                <g class="owl-letter-seal">
+                  <path d="M127 217h26l-4 38h-18Z" fill="#f3dfba"/>
+                  <circle cx="140" cy="234" r="12" fill="#b16d50" stroke="#f6dba1" stroke-width="3"/>
+                  <path d="m140 226 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2-5.6-3-5.6 3 1.2-6.2-4.6-4.3 6.3-.8Z" fill="#f4d58f"/>
+                </g>
+              </g>
+            </svg>
+            <span class="click-ring" aria-hidden="true"></span>
+          </button>
+
+          <div class="letter-wrap" id="letter" aria-live="polite">
+            <div class="letter-shadow" aria-hidden="true"></div>
+            <article class="letter" id="letterCard">
+              <div class="letter-flap" aria-hidden="true"></div>
+              <div class="letter-inner">
+                <div class="letter-topline"><span>Night Post</span><span>20—24</span></div>
+                <div class="image-frame">
+                  <img id="letterImage" src="public/assets/letter.png" alt="Ваша картинка в письме" />
+                  <div class="image-fallback" id="imageFallback" hidden>
+                    <span></span>
+                  </div>
+                </div>
+                <div class="letter-caption">
+                  <span class="caption-line"></span>
+                  <p id="letterCaption">Для вас, от анонима</p>
+                  <span class="caption-stamp"></span>
+                </div>
+              </div>
+              <button class="close-letter" id="closeLetter" type="button" aria-label="Закрыть письмо">×</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="action-copy" aria-hidden="true">
+          <span class="action-key">CLICK TO OPEN</span>
+          <span class="action-line"></span>
+          <span class="action-key">OPENED WITH CARE</span>
+        </div>
+      </section>
+
+      <footer class="footer-note">
+        <span>Иногда важное приходит тихо.</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
